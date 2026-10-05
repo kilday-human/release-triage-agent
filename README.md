@@ -1,5 +1,7 @@
 # Release-Readiness Triage Agent
 
+*Flags what's missing from a release, not what's present. Built against ArduPilot.* 
+
 ## Problem
 
 Release go/no-go decisions get made on whatever evidence happens to be
