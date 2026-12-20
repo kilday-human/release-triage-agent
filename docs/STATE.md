@@ -8,9 +8,9 @@ Data layer works, report generation works. Verified against
 unresolved): 3 results, each individually hand-checked against GitHub,
 not just trusted from the pipeline's own output. Rerun after adding
 report generation reproduced the same 94/29/0 exactly, no drift.
-Repo is on GitHub, private, pushed:
-https://github.com/kilday-human/release-triage-agent. No README yet,
-no CLI wrapper (run directly via `python data_layer.py`). One run now
+Repo is on GitHub, public, with a README:
+https://github.com/kilday-human/release-triage-agent.
+No CLI wrapper (run directly via `python data_layer.py`). One run now
 produces both a terminal report and a saved markdown file at
 `reports/<base-tag>_to_<head-tag>.md`.
 
